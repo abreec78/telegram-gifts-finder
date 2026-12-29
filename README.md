@@ -1,2 +1,1 @@
-# telegram-gifts-finder
-Temporary public Gifts Finder demo, no login required
+Gifts Finder: temporary static GitHub Pages demo. No ChatGPT or user sign-in dependency. Public gift metadata snapshot dated 2026-12-29 and pricing snapshot 2026-12-26. Live lookup for unlisted gifts requires a separate server. No profile, token or account data.
