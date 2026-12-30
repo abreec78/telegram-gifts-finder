@@ -1,0 +1,81 @@
+/* Responsive compatibility: physical margins and explicit illustration sizing.
+   Keep the desktop design unchanged above 1100px. */
+@media (max-width:1100px) {
+  .wrap { margin-left:auto; margin-right:auto; max-width:1180px; }
+  .hero {grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-gap:28px;}
+  .hero-copy,.hero-visual,.about>*,.process>*,.contact>*,.partner>*,
+  .goal-grid>*,.product-body,.heading-row>* {min-width:0;}
+  .hero-visual {width:100%; min-height:0; height:calc(50vw - 46px); max-height:540px; aspect-ratio:auto;}
+  .hero h1 {font-size:clamp(4rem,8vw,6.6rem);}
+  .goal-grid {grid-gap:14px;}
+}
+@media (max-width:900px) {
+  .wrap {width:calc(100% - 36px); margin-left:auto; margin-right:auto;}
+  .top {min-height:72px;}
+  .top nav {display:none;}
+  .top .brand {min-width:0; font-size:12px; letter-spacing:.08em;}
+  .brand {gap:0;}
+  .brand .monogram {flex:0 0 36px; width:36px; height:36px; margin-right:12px; font-size:26px; border-radius:12px;}
+  .brand-mini {font-size:9px; letter-spacing:.06em;}
+  .top .small {flex:none; padding:8px 13px; font-size:13px;}
+  .hero {display:block; padding:28px 0 34px;}
+  .hero h1 {font-size:60px; font-size:clamp(3.65rem,14vw,6rem); line-height:.97; margin:21px 0 17px;}
+  .hero .eyebrow {display:inline-flex; gap:0; letter-spacing:.12em; font-size:11px;}
+  .hero .eyebrow .dot {flex:none; margin-right:8px;}
+  .hero .lead {font-size:21px; line-height:1.4; margin:0 0 16px;}
+  .hero .intro {font-size:16px; line-height:1.6; margin:0 0 18px;}
+  .actions {display:flex; flex-wrap:wrap; gap:0; margin-top:0;}
+  .actions>* {margin:0 14px 12px 0; max-width:100%;}
+  .hero .fine {margin:0; line-height:1.5;}
+  .hero-visual {display:block; margin-top:24px; width:100%; height:calc(100vw - 36px); max-height:480px; min-height:0; aspect-ratio:auto;}
+  .visual-caption {padding:20px; gap:0;}
+  .visual-caption>span:first-child {margin-right:12px;}
+  .split {display:block; line-height:1.5;}
+  .split span {display:block; margin-top:7px; font-size:12px;}
+  .section {padding-block:45px; padding-top:45px; padding-bottom:45px;}
+  .about,.process,.contact {grid-template-columns:minmax(0,1fr); grid-gap:18px;}
+  .about-right {padding-top:0;}
+  .heading-row {display:block; margin-bottom:22px;}
+  .heading-row>p {margin-top:12px;}
+  .goal-grid {grid-template-columns:repeat(2,minmax(0,1fr)); grid-gap:12px;}
+  .goal {padding:18px; min-height:0;}
+  .product-list {grid-gap:15px;}
+  .product {grid-template-columns:minmax(0,1fr);}
+  .product-body {padding:21px;}
+  .product-art {min-height:170px;}
+  .partner {grid-template-columns:minmax(0,1fr);}
+  .partner-main {padding:26px;}
+  .partner-visual {min-height:195px;}
+  .choice {padding:20px;}
+  .choices {gap:0;}
+  .choices button {margin:0 8px 8px 0; max-width:100%; white-space:normal;}
+  .foot {align-items:flex-start; flex-wrap:wrap; gap:0;}
+  .foot p {width:100%; order:3; text-align:left; margin:15px 0 0;}
+  .foot>a:last-child {margin-left:auto;}
+  .button,.choice textarea,.text-link,.contact-details {overflow-wrap:break-word; word-wrap:break-word;}
+  .button {max-width:100%;}
+  .choice textarea {max-width:100%; display:block;}
+}
+@media (max-width:480px) {
+  .hero h1 {font-size:54px; font-size:clamp(3.3rem,15.2vw,4.5rem);}
+  .hero .actions {display:block;}
+  .hero .actions .primary {display:flex; width:100%; margin:0 0 13px; min-height:48px;}
+  .hero .actions .text-link {display:block; margin:0 0 14px; text-align:center;}
+  .goal-grid {grid-template-columns:minmax(0,1fr);}
+  .goal h3 {font-size:21px;}
+  .goal .symbol {margin-bottom:9px;}
+  .goal p {margin:11px 0 13px;}
+  .section h2,.partner h2 {font-size:38px; font-size:clamp(2rem,10vw,2.7rem); line-height:1.08; overflow-wrap:break-word;}
+  .choice h3 {font-size:22px;}
+  .product-body,.partner-main,.choice {padding:19px;}
+  .partner-visual>span {font-size:48px;}
+}
+@media(max-width:360px) {
+  .wrap {width:calc(100% - 32px);}
+  .hero-visual {height:calc(100vw - 32px);}
+  .top .small {padding:7px 10px;}
+  .brand .monogram {margin-right:9px;}
+  .visual-caption {padding:15px;}
+  .visual-caption>span:first-child {font-size:24px;}
+  .micro {font-size:9px; letter-spacing:.08em;}
+}
